@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeBath - Premium Bathroom Accessories</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Glass Navbar -->
+    <nav class="glass-navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="LuxeBath" onerror="this.src='https://via.placeholder.com/150x50?text=LuxeBath'">
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <div class="dropdown">
+                    <a href="#" class="dropbtn">Categories <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="products.html?category=faucets">Faucets</a>
+                        <a href="products.html?category=showers">Showers</a>
+                        <a href="products.html?category=mirrors">Mirrors</a>
+                        <a href="products.html?category=storage">Storage</a>
+                        <a href="products.html?category=dispensers">Dispensers</a>
+                        <a href="products.html?category=towel-holders">Towel Holders</a>
+                    </div>
+                </div>
+                <a href="products.html">Products</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="login.html" class="login-btn" id="authBtn">Login</a>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </div>
+            </div>
+            
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="animate-fade-slide">Elevate Your Bathroom Experience</h1>
+            <p class="animate-fade-slide delay-1">Discover premium quality bathroom accessories for modern living</p>
+            <a href="products.html" class="shop-now-btn animate-ripple">Shop Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Category Cards -->
+    <section class="categories">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-card" data-category="faucets">
+                <img src="https://images.unsplash.com/photo-1584622650111-993b426ec4dc?w=400" alt="Faucets">
+                <h3>Faucets</h3>
+                <p>Modern & Classic Designs</p>
+                <div class="card-overlay"></div>
+            </div>
+            <div class="category-card" data-category="showers">
+                <img src="https://images.unsplash.com/photo-1620628459187-9b3d41e0a344?w=400" alt="Showers">
+                <h3>Showers</h3>
+                <p>Luxury Shower Systems</p>
+                <div class="card-overlay"></div>
+            </div>
+            <div class="category-card" data-category="mirrors">
+                <img src="https://images.unsplash.com/photo-1620628459750-552666997cf9?w=400" alt="Mirrors">
+                <h3>Mirrors</h3>
+                <p>LED & Anti-fog</p>
+                <div class="card-overlay"></div>
+            </div>
+            <div class="category-card" data-category="storage">
+                <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?w=400" alt="Storage">
+                <h3>Storage</h3>
+                <p>Smart Organization</p>
+                <div class="card-overlay"></div>
+            </div>
+            <div class="category-card" data-category="dispensers">
+                <img src="https://images.unsplash.com/photo-1584622781562-1d987f7333c1?w=400" alt="Dispensers">
+                <h3>Dispensers</h3>
+                <p>Automatic & Manual</p>
+                <div class="card-overlay"></div>
+            </div>
+            <div class="category-card" data-category="towel-holders">
+                <img src="https://images.unsplash.com/photo-1584622650111-993b426ec4dc?w=400" alt="Towel Holders">
+                <h3>Towel Holders</h3>
+                <p>Heated & Standard</p>
+                <div class="card-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-grid" id="featuredProducts">
+            <!-- Products will be loaded dynamically -->
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us">
+        <h2 class="section-title">Why Choose LuxeBath</h2>
+        <div class="features-grid">
+            <div class="feature">
+                <i class="fas fa-truck"></i>
+                <h3>Free Shipping</h3>
+                <p>On orders over $50</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <h3>2 Year Warranty</h3>
+                <p>On all products</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-clock"></i>
+                <h3>24/7 Support</h3>
+                <p>Always here to help</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-undo"></i>
+                <h3>30-Day Returns</h3>
+                <p>Hassle-free returns</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LuxeBath</h3>
+                <p>Premium bathroom accessories for modern living</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="login.html">Account</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Bath St, Design City</p>
+                <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                <p><i class="fas fa-envelope"></i> info@luxebath.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 LuxeBath. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

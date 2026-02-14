@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice - LuxeBath</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="glass-navbar">
+        <!-- Same navbar as index.html -->
+    </nav>
+
+    <div class="invoice-container" id="invoiceContent">
+        <div class="invoice-header">
+            <div class="invoice-title">
+                <h1>Invoice</h1>
+                <p id="orderId">Order #: <span>LUXE-2024-001</span></p>
+                <p id="orderDate">Date: <span>March 15, 2024</span></p>
+            </div>
+            <div class="invoice-logo">
+                <img src="assets/logo.png" alt="LuxeBath">
+            </div>
+        </div>
+
+        <div class="invoice-addresses">
+            <div class="billing-address">
+                <h3>Billing Address</h3>
+                <p id="billingName">John Doe</p>
+                <p id="billingAddress">123 Main St, Apt 4B</p>
+                <p id="billingCity">New York, NY 10001</p>
+                <p id="billingPhone">+1 234 567 890</p>
+            </div>
+            <div class="shipping-address">
+                <h3>Shipping Address</h3>
+                <p id="shippingName">John Doe</p>
+                <p id="shippingAddress">123 Main St, Apt 4B</p>
+                <p id="shippingCity">New York, NY 10001</p>
+                <p id="shippingPhone">+1 234 567 890</p>
+            </div>
+        </div>
+
+        <table class="invoice-items">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody id="invoiceItems">
+                <!-- Items will be loaded dynamically -->
+            </tbody>
+        </table>
+
+        <div class="invoice-summary">
+            <div class="summary-row">
+                <span>Subtotal:</span>
+                <span id="invoiceSubtotal">$199.99</span>
+            </div>
+            <div class="summary-row">
+                <span>Shipping:</span>
+                <span id="invoiceShipping">$10.00</span>
+            </div>
+            <div class="summary-row">
+                <span>Tax:</span>
+                <span id="invoiceTax">$20.00</span>
+            </div>
+            <div class="summary-row total">
+                <span>Total:</span>
+                <span id="invoiceTotal">$229.99</span>
+            </div>
+        </div>
+
+        <div class="invoice-payment">
+            <h3>Payment Method</h3>
+            <p id="paymentMethod">Credit Card (**** 4242)</p>
+        </div>
+
+        <div class="invoice-actions">
+            <button class="print-btn" onclick="window.print()">
+                <i class="fas fa-print"></i> Print
+            </button>
+            <button class="pdf-btn" id="downloadPDF">
+                <i class="fas fa-file-pdf"></i> Download PDF
+            </button>
+        </div>
+    </div>
+
+    <!-- Review Section -->
+    <section class="review-section">
+        <h3>Rate Your Experience</h3>
+        <div class="star-rating">
+            <i class="far fa-star" data-rating="1"></i>
+            <i class="far fa-star" data-rating="2"></i>
+            <i class="far fa-star" data-rating="3"></i>
+            <i class="far fa-star" data-rating="4"></i>
+            <i class="far fa-star" data-rating="5"></i>
+        </div>
+        <textarea placeholder="Write your review..." id="reviewText"></textarea>
+        <button class="submit-review" id="submitReview">Submit Review</button>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LuxeBath</h3>
+                <p>Premium bathroom accessories for modern living</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="login.html">Account</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Bath St, Design City</p>
+                <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                <p><i class="fas fa-envelope"></i> info@luxebath.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 LuxeBath. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/invoice.js"></script>
+</body>
+</html>

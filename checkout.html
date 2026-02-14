@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - LuxeBath</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="glass-navbar">
+        <!-- Same navbar as index.html -->
+    </nav>
+
+    <div class="checkout-container">
+        <div class="checkout-steps">
+            <div class="step active">1. Cart</div>
+            <div class="step">2. Shipping</div>
+            <div class="step">3. Payment</div>
+        </div>
+
+        <div class="checkout-content">
+            <!-- Cart Summary -->
+            <div class="cart-summary" id="cartSummary">
+                <h3>Your Cart</h3>
+                <div class="cart-items" id="cartItems">
+                    <!-- Cart items will be loaded dynamically -->
+                </div>
+                <div class="cart-total">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="cart-total">
+                    <span>Shipping:</span>
+                    <span id="shipping">$0.00</span>
+                </div>
+                <div class="cart-total">
+                    <span>Tax:</span>
+                    <span id="tax">$0.00</span>
+                </div>
+                <div class="cart-total grand-total">
+                    <span>Total:</span>
+                    <span id="grandTotal">$0.00</span>
+                </div>
+            </div>
+
+            <!-- Address Form -->
+            <div class="address-form">
+                <h3>Shipping Address</h3>
+                <form id="addressForm">
+                    <div class="form-row">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" placeholder="Address Line 1" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" placeholder="Address Line 2">
+                    </div>
+                    <div class="form-row">
+                        <input type="text" placeholder="City" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" placeholder="State/Province" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" placeholder="ZIP/Postal Code" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Payment Options -->
+            <div class="payment-options">
+                <h3>Payment Method</h3>
+                <div class="payment-methods">
+                    <label class="payment-method">
+                        <input type="radio" name="payment" value="upi" checked>
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>UPI</span>
+                    </label>
+                    <label class="payment-method">
+                        <input type="radio" name="payment" value="card">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Card</span>
+                    </label>
+                    <label class="payment-method">
+                        <input type="radio" name="payment" value="cod">
+                        <i class="fas fa-money-bill"></i>
+                        <span>Cash on Delivery</span>
+                    </label>
+                </div>
+
+                <!-- Card Details (hidden by default) -->
+                <div class="card-details" id="cardDetails" style="display: none;">
+                    <input type="text" placeholder="Card Number">
+                    <div class="card-row">
+                        <input type="text" placeholder="MM/YY">
+                        <input type="text" placeholder="CVV">
+                    </div>
+                </div>
+
+                <!-- UPI Details (hidden by default) -->
+                <div class="upi-details" id="upiDetails" style="display: none;">
+                    <input type="text" placeholder="UPI ID">
+                </div>
+            </div>
+
+            <!-- Coupon Code -->
+            <div class="coupon-section">
+                <h3>Have a coupon?</h3>
+                <div class="coupon-input">
+                    <input type="text" id="couponCode" placeholder="Enter coupon code">
+                    <button id="applyCoupon">Apply</button>
+                </div>
+            </div>
+
+            <!-- Place Order Button -->
+            <button class="place-order-btn" id="placeOrder">
+                Place Order
+            </button>
+        </div>
+    </div>
+
+    <!-- Loading Animation -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <p>Processing your order...</p>
+    </div>
+
+    <!-- Success Animation -->
+    <div class="success-overlay" id="successOverlay">
+        <div class="success-animation">
+            <i class="fas fa-check-circle"></i>
+            <h2>Order Placed Successfully!</h2>
+            <p>Redirecting to invoice...</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LuxeBath</h3>
+                <p>Premium bathroom accessories for modern living</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="login.html">Account</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Bath St, Design City</p>
+                <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                <p><i class="fas fa-envelope"></i> info@luxebath.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 LuxeBath. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>
